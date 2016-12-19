@@ -1,6 +1,22 @@
 ### Welcome to the repo2 wiki!
 ### this is a test page of the mark down syntax!
 
+###code
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        // Example of a call to a native method
+        TextView tv = (TextView) findViewById(R.id.sample_text);
+        tv.setText(stringFromJNI());
+    }
+
+
+###code
+    this code
+
+I `strongly` recommend against using any `<blink>` tags.
 ![alt text](file:///C:/Users/cga2351/Desktop/1.jpg "Title")
 
 I get 10 times more traffic from [Google][google link] than from
